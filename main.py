@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Life With AI — one-line entry (<=140 chars).
 
-Angle: a reminder chain where the AI reminds itself to remind me,
-until both of us get pinged and neither remembers why.
+Angle: a reminder chain with follow-through — my assistant reminded
+me, I reminded it back, and now the reminder has its own reminder.
 No arguments; writes /output/entry.txt (OUTPUT_PATH overrides).
 """
 import os
 from pathlib import Path
 
-ENTRY = "My AI set a reminder to remind me to set a reminder — now we both get pinged, and neither of us remembers why."
+ENTRY = "My assistant reminded me, I reminded it back, and now the reminder has a reminder with better follow-through than me."
 
 
 def main() -> None:
