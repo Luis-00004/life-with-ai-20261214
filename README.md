@@ -8,11 +8,11 @@ Competition: https://make.fun/c/u-anhtan7d123-one-line-real-laughs-life-with-ai-
 
 ## Entry
 
-> My AI set a reminder to remind me to set a reminder — now we both get pinged, and neither of us remembers why.
+> My assistant reminded me, I reminded it back, and now the reminder has a reminder with better follow-through than me.
 
 ## Angle
 
-A reminder chain: the AI reminds itself to remind me to set a reminder, until both of us get pinged and neither of us remembers why.
+A reminder chain with follow-through: my assistant reminded me, I reminded it back, and now the reminder has its own reminder — with better follow-through than me.
 
 ## Run
 
