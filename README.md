@@ -6,6 +6,8 @@
 
 Competition: https://make.fun/c/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589
 
+Bounty: [Life With AI Assistants](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+
 ## Entry
 
 > My assistant reminded me, I reminded it back, and now the reminder has a reminder with better follow-through than me.
